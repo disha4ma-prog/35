@@ -1,0 +1,86 @@
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+.social-right{
+    position:fixed;
+    top:50%;
+    right:15px;
+    transform:translateY(-50%);
+    z-index:9999;
+}
+
+.social-right a{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:50px;
+    height:50px;
+    margin:8px 0;
+    border-radius:50%;
+    background:#fff;
+    border:2px solid;
+    text-decoration:none;
+    font-size:28px;
+    transition:.3s;
+}
+
+/* Facebook */
+.social-right .facebook{
+    border-color:#1877F2;
+    color:#1877F2;
+}
+.social-right .facebook:hover{
+    background:#1877F2;
+    color:#fff;
+}
+
+/* Instagram */
+.social-right .instagram{
+    border-color:#E4405F;
+    color:#E4405F;
+}
+.social-right .instagram:hover{
+    background:#E4405F;
+    color:#fff;
+}
+
+/* WhatsApp */
+.social-right .whatsapp{
+    border-color:#25D366;
+    color:#25D366;
+}
+.social-right .whatsapp:hover{
+    background:#25D366;
+    color:#fff;
+}
+
+/* RSS */
+.social-right .rss{
+    border-color:#FF6600;
+    color:#FF6600;
+}
+.social-right .rss:hover{
+    background:#FF6600;
+    color:#fff;
+}
+</style>
+
+<div class="social-right">
+
+<a class="facebook" href="https://www.facebook.com/YOURPAGE" target="_blank">
+    <i class="fab fa-facebook-f"></i>
+</a>
+
+<a class="instagram" href="https://www.instagram.com/YOURUSERNAME" target="_blank">
+    <i class="fab fa-instagram"></i>
+</a>
+
+<a class="whatsapp" href="https://wa.me/94771234567" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<a class="rss" href="/feeds/posts/default" target="_blank">
+    <i class="fas fa-rss"></i>
+</a>
+
+</div>
